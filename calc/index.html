@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Finance Calculators for SIP, Mutual Fund, Tax, EMI, FD, and more!">
+    <title>Finance Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Finance Calc</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#sip">SIP Calculator</a></li>
+                <li><a href="#mutual-fund">Mutual Fund Calculator</a></li>
+                <li><a href="#emi">EMI Calculator</a></li>
+                <li><a href="#fd">FD Calculator</a></li>
+                <li><a href="#real-estate">Real Estate Calculator</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Calculate Your Finances Easily</h2>
+        <p>Use our financial tools to plan your future.</p>
+    </section>
+
+    <!-- SIP Calculator -->
+    <section id="sip" class="calculator">
+        <h3>SIP Calculator</h3>
+        <div class="calculator-form">
+            <label for="sip-investment">Monthly Investment (₹): </label>
+            <input type="number" id="sip-investment" placeholder="Enter Amount">
+            <label for="sip-rate">Expected Return (%): </label>
+            <input type="number" id="sip-rate" placeholder="Annual Return">
+            <label for="sip-duration">Investment Duration (years): </label>
+            <input type="number" id="sip-duration" placeholder="Duration in Years">
+            <button onclick="calculateSIP()">Calculate</button>
+        </div>
+        <div id="sip-result" class="result"></div>
+    </section>
+
+    <!-- Add other calculators similarly -->
+
+    <footer>
+        <p>© 2025 Finance Calc. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
